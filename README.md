@@ -3,7 +3,7 @@
 Este repositório é o ponto de partida do [simcopy](https://github.com/gbozelli/SimCOPy). Aqui estão os notebooks e o script que originaram o simulador, e a primeira tentativa de separar esse código em módulos.
 Ele fica guardado como referência: os erros abaixo estão declarados, mas não serão corrigidos aqui. As correções estão no simcopy.
 
-Antes, algumas definições:
+Algumas definições:
 - Notebooks: os seis notebooks de aula escritos pelo professor, do sistema coerente simplificado até o sistema com duas polarizações e fibra,
 - Script original: 'professor/draft.py', que é o notebook 6 exportado para Python, sem nenhuma alteração,
 - Versão consertada: 'professor/draft_fixed.py', o script original reorganizado para rodar do começo ao fim. Por padrão, ela mantém os erros de física, e só corrige parte deles se for pedido,
