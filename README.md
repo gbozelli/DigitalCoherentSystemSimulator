@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Simulador de sistema coerente digital
 
 Este repositório é o ponto de partida do [simcopy](https://github.com/gbozelli/SimCOPy). Aqui estão os notebooks e o script que originaram o simulador, e a primeira tentativa de separar esse código em módulos.
@@ -399,4 +398,3 @@ This simulator is suitable for:
 ## License
 
 This project is released under the MIT License.
->>>>>>> 8389a7334a8f13e4cee69b6c46647807ea6ff2a6
